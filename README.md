@@ -1,4 +1,4 @@
-# 📚 AI Library Assistant: mượn trả sách bằng tiếng Việt
+# AI Library Assistant: mượn trả sách bằng tiếng Việt
 
 ![tests](../../actions/workflows/tests.yml/badge.svg)
 
