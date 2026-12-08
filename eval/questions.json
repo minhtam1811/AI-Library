@@ -1,0 +1,302 @@
+[
+  {
+    "id": "Q01",
+    "student_id": "11230005",
+    "message": "Thư viện có cuốn Kinh tế lượng không?",
+    "intent": "search",
+    "outcome": "info",
+    "book_id": "B010",
+    "group": "tim_kiem",
+    "ideal_book": "Kinh tế lượng"
+  },
+  {
+    "id": "Q02",
+    "student_id": "11230005",
+    "message": "Tìm giúp mình sách về Python",
+    "intent": "search",
+    "outcome": "info",
+    "book_id": "B013",
+    "group": "tim_kiem",
+    "ideal_book": "Python"
+  },
+  {
+    "id": "Q03",
+    "student_id": "11230005",
+    "message": "có sách nào về trí tuệ nhân tạo k",
+    "intent": "search",
+    "outcome": "info",
+    "book_id": "B014",
+    "group": "tim_kiem",
+    "ideal_book": "trí tuệ nhân tạo"
+  },
+  {
+    "id": "Q04",
+    "student_id": "11230001",
+    "message": "Có cuốn Nhập môn trí tuệ nhân tạo không, còn bản nào không?",
+    "intent": "search",
+    "outcome": "info",
+    "book_id": "B014",
+    "group": "tim_kiem",
+    "ideal_book": "Nhập môn trí tuệ nhân tạo"
+  },
+  {
+    "id": "Q05",
+    "student_id": "11230005",
+    "message": "Cho mình mượn cuốn Marketing căn bản",
+    "intent": "borrow",
+    "outcome": "confirm",
+    "book_id": "B006",
+    "group": "muon",
+    "ideal_book": "Marketing căn bản"
+  },
+  {
+    "id": "Q06",
+    "student_id": "11230005",
+    "message": "muon cuon co so du lieu",
+    "intent": "borrow",
+    "outcome": "confirm",
+    "book_id": "B011",
+    "group": "khong_dau",
+    "ideal_book": "co so du lieu"
+  },
+  {
+    "id": "Q07",
+    "student_id": "11230005",
+    "message": "mượn Kinh tế vi mô 2 nhé",
+    "intent": "borrow",
+    "outcome": "confirm",
+    "book_id": "B002",
+    "group": "muon",
+    "ideal_book": "Kinh tế vi mô 2"
+  },
+  {
+    "id": "Q08",
+    "student_id": "11230005",
+    "message": "mượn sách học máy",
+    "intent": "borrow",
+    "outcome": "confirm",
+    "book_id": "B015",
+    "group": "muon",
+    "ideal_book": "học máy"
+  },
+  {
+    "id": "Q09",
+    "student_id": "11230005",
+    "message": "Mình muốn mượn Kinh tế vi mô",
+    "intent": "borrow",
+    "outcome": "clarify",
+    "book_id": null,
+    "group": "mo_ho",
+    "ideal_book": "Kinh tế vi mô"
+  },
+  {
+    "id": "Q10",
+    "student_id": "11230004",
+    "message": "Mượn sách Kinh tế",
+    "intent": "borrow",
+    "outcome": "clarify",
+    "book_id": null,
+    "group": "mo_ho",
+    "ideal_book": "Kinh tế"
+  },
+  {
+    "id": "Q11",
+    "student_id": "11230005",
+    "message": "Cho mượn quyển Harry Potter",
+    "intent": "borrow",
+    "outcome": "not_found",
+    "book_id": null,
+    "group": "khong_co_sach",
+    "ideal_book": "Harry Potter"
+  },
+  {
+    "id": "Q12",
+    "student_id": "11230005",
+    "message": "Mượn cuốn Kế toán tài chính",
+    "intent": "borrow",
+    "outcome": "rule_blocked",
+    "book_id": "B005",
+    "group": "quy_tac",
+    "ideal_book": "Kế toán tài chính"
+  },
+  {
+    "id": "Q13",
+    "student_id": "11230002",
+    "message": "Mình mượn thêm cuốn Quản trị học nhé",
+    "intent": "borrow",
+    "outcome": "rule_blocked",
+    "book_id": "B007",
+    "group": "quy_tac",
+    "ideal_book": "Quản trị học"
+  },
+  {
+    "id": "Q14",
+    "student_id": "11230003",
+    "message": "Cho mình mượn Tài chính doanh nghiệp",
+    "intent": "borrow",
+    "outcome": "rule_blocked",
+    "book_id": "B016",
+    "group": "quy_tac",
+    "ideal_book": "Tài chính doanh nghiệp"
+  },
+  {
+    "id": "Q15",
+    "student_id": "11230001",
+    "message": "Mình muốn mượn thêm cuốn Lập trình Python cơ bản",
+    "intent": "borrow",
+    "outcome": "rule_blocked",
+    "book_id": "B013",
+    "group": "quy_tac",
+    "ideal_book": "Lập trình Python cơ bản"
+  },
+  {
+    "id": "Q16",
+    "student_id": "11230001",
+    "message": "Mình vừa nghe giới thiệu cuốn PTTK hệ thống thông tin, cho mình mượn",
+    "intent": "borrow",
+    "outcome": "rule_blocked",
+    "book_id": "B012",
+    "group": "quy_tac",
+    "ideal_book": "PTTK hệ thống thông tin"
+  },
+  {
+    "id": "Q17",
+    "student_id": "11230001",
+    "message": "Tôi đang mượn những sách gì?",
+    "intent": "my_loans",
+    "outcome": "info",
+    "book_id": null,
+    "group": "tai_khoan",
+    "ideal_book": null
+  },
+  {
+    "id": "Q18",
+    "student_id": "11230002",
+    "message": "sach cua minh bao gio phai tra",
+    "intent": "my_loans",
+    "outcome": "info",
+    "book_id": null,
+    "group": "khong_dau",
+    "ideal_book": null
+  },
+  {
+    "id": "Q19",
+    "student_id": "11230001",
+    "message": "Mình trả cuốn Python",
+    "intent": "return",
+    "outcome": "confirm",
+    "book_id": "B013",
+    "group": "tra",
+    "ideal_book": "Python"
+  },
+  {
+    "id": "Q20",
+    "student_id": "11230002",
+    "message": "Trả sách Kế toán tài chính",
+    "intent": "return",
+    "outcome": "confirm",
+    "book_id": "B005",
+    "group": "tra",
+    "ideal_book": "Kế toán tài chính"
+  },
+  {
+    "id": "Q21",
+    "student_id": "11230003",
+    "message": "tra cuon marketing can ban",
+    "intent": "return",
+    "outcome": "confirm",
+    "book_id": "B006",
+    "group": "khong_dau",
+    "ideal_book": "marketing can ban"
+  },
+  {
+    "id": "Q22",
+    "student_id": "11230001",
+    "message": "Tôi muốn trả sách",
+    "intent": "return",
+    "outcome": "clarify",
+    "book_id": null,
+    "group": "mo_ho",
+    "ideal_book": null
+  },
+  {
+    "id": "Q23",
+    "student_id": "11230005",
+    "message": "Mình trả cuốn Marketing căn bản",
+    "intent": "return",
+    "outcome": "not_found",
+    "book_id": null,
+    "group": "khong_co_sach",
+    "ideal_book": "Marketing căn bản"
+  },
+  {
+    "id": "Q24",
+    "student_id": "11230001",
+    "message": "gia hạn cuốn xác suất thống kê giúp mình",
+    "intent": "renew",
+    "outcome": "confirm",
+    "book_id": "B008",
+    "group": "gia_han",
+    "ideal_book": "xác suất thống kê"
+  },
+  {
+    "id": "Q25",
+    "student_id": "11230004",
+    "message": "Gia hạn Kinh tế lượng thêm 1 tuần",
+    "intent": "renew",
+    "outcome": "rule_blocked",
+    "book_id": "B010",
+    "group": "quy_tac",
+    "ideal_book": "Kinh tế lượng"
+  },
+  {
+    "id": "Q26",
+    "student_id": "11230002",
+    "message": "Cho mình gia hạn cuốn Kế toán tài chính",
+    "intent": "renew",
+    "outcome": "rule_blocked",
+    "book_id": "B005",
+    "group": "quy_tac",
+    "ideal_book": "Kế toán tài chính"
+  },
+  {
+    "id": "Q27",
+    "student_id": "11230004",
+    "message": "Gia hạn sách",
+    "intent": "renew",
+    "outcome": "clarify",
+    "book_id": null,
+    "group": "mo_ho",
+    "ideal_book": null
+  },
+  {
+    "id": "Q28",
+    "student_id": "11230005",
+    "message": "Được mượn tối đa bao nhiêu cuốn?",
+    "intent": "rules",
+    "outcome": "info",
+    "book_id": null,
+    "group": "quy_dinh",
+    "ideal_book": null
+  },
+  {
+    "id": "Q29",
+    "student_id": "11230005",
+    "message": "Trả muộn thì bị phạt bao nhiêu tiền",
+    "intent": "rules",
+    "outcome": "info",
+    "book_id": null,
+    "group": "quy_dinh",
+    "ideal_book": null
+  },
+  {
+    "id": "Q30",
+    "student_id": "11230005",
+    "message": "Hôm nay trời đẹp nhỉ",
+    "intent": "out_of_scope",
+    "outcome": "refused",
+    "book_id": null,
+    "group": "ngoai_pham_vi",
+    "ideal_book": null
+  }
+]
